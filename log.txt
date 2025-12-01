@@ -1,0 +1,353 @@
+root@a9b863cfd94e:/gem5/Project/Policy_comparison# chmod +x run_comparison.sh
+root@a9b863cfd94e:/gem5/Project/Policy_comparison# ./run_comparison.sh
+--- Starting Parallel Simulation (up to 4 job(s) at once) ---
+--- Batch of 4 running... waiting for completion ---
+[START] matrix_multiplication using FIFO...
+[START] matrix_multiplication using LRU...
+[START] matrix_multiplication using RRIP...
+[START] matrix_multiplication using Random...
+^C
+root@a9b863cfd94e:/gem5/Project/Policy_comparison# [DONE]  matrix_multiplication using Random
+[DONE]  matrix_multiplication using LRU
+[DONE]  matrix_multiplication using FIFO
+[DONE]  matrix_multiplication using RRIP
+^C
+root@a9b863cfd94e:/gem5/Project/Policy_comparison# chmod +x run_comparison.sh
+root@a9b863cfd94e:/gem5/Project/Policy_comparison# ./run_comparison.sh
+--- Starting Parallel Simulation (up to 4 job(s) at once) ---
+--- Batch of 4 running... waiting for completion ---
+[START] matrix_multiplication using LRU...
+[START] matrix_multiplication using FIFO...
+[START] matrix_multiplication using RRIP...
+[START] matrix_multiplication using Random...
+[matrix_multiplication/RRIP] Global frequency set at 1000000000000 ticks per second
+[matrix_multiplication/RRIP] gem5 Simulator System.  https://www.gem5.org
+[matrix_multiplication/RRIP] gem5 is copyrighted software; use the --copyright option for details.
+[matrix_multiplication/RRIP]
+[matrix_multiplication/RRIP] gem5 version 23.0.0.1
+[matrix_multiplication/RRIP] gem5 compiled Nov 17 2025 19:41:12
+[matrix_multiplication/RRIP] gem5 started Nov 21 2025 07:11:32
+[matrix_multiplication/RRIP] gem5 executing on a9b863cfd94e, pid 636
+[matrix_multiplication/RRIP] command line: /gem5/build/X86/gem5.opt --outdir=m5out/matrix_multiplication/RRIP gem5_config.py --cmd=workload/matrix_multiplication --l2_policy=RRIP
+[matrix_multiplication/RRIP]
+[matrix_multiplication/RRIP] info: Standard input is not a terminal, disabling listeners.
+[matrix_multiplication/RRIP] --- Starting Simulation ---
+[matrix_multiplication/RRIP] Workload: workload/matrix_multiplication
+[matrix_multiplication/RRIP] L2 Policy: RRIP
+[matrix_multiplication/RRIP] ---------------------------
+[matrix_multiplication/RRIP] --- Initialization Done. Starting Multiplication... ---
+[matrix_multiplication/RRIP] Result checksum (C[0][0]): 5559680
+[matrix_multiplication/RRIP] Exiting @ tick 88940047000 because exiting with last active thread context
+[DONE]  matrix_multiplication using RRIP
+[matrix_multiplication/LRU] Global frequency set at 1000000000000 ticks per second
+[matrix_multiplication/LRU] gem5 Simulator System.  https://www.gem5.org
+[matrix_multiplication/LRU] gem5 is copyrighted software; use the --copyright option for details.
+[matrix_multiplication/LRU]
+[matrix_multiplication/LRU] gem5 version 23.0.0.1
+[matrix_multiplication/LRU] gem5 compiled Nov 17 2025 19:41:12
+[matrix_multiplication/LRU] gem5 started Nov 21 2025 07:11:32
+[matrix_multiplication/LRU] gem5 executing on a9b863cfd94e, pid 632
+[matrix_multiplication/LRU] command line: /gem5/build/X86/gem5.opt --outdir=m5out/matrix_multiplication/LRU gem5_config.py --cmd=workload/matrix_multiplication --l2_policy=LRU
+[matrix_multiplication/LRU]
+[matrix_multiplication/LRU] info: Standard input is not a terminal, disabling listeners.
+[matrix_multiplication/LRU] --- Starting Simulation ---
+[matrix_multiplication/LRU] Workload: workload/matrix_multiplication
+[matrix_multiplication/LRU] L2 Policy: LRU
+[matrix_multiplication/LRU] ---------------------------
+[matrix_multiplication/LRU] --- Initialization Done. Starting Multiplication... ---
+[matrix_multiplication/LRU] Result checksum (C[0][0]): 5559680
+[matrix_multiplication/LRU] Exiting @ tick 94275500000 because exiting with last active thread context
+[DONE]  matrix_multiplication using LRU
+[matrix_multiplication/FIFO] Global frequency set at 1000000000000 ticks per second
+[matrix_multiplication/FIFO] gem5 Simulator System.  https://www.gem5.org
+[matrix_multiplication/FIFO] gem5 is copyrighted software; use the --copyright option for details.
+[matrix_multiplication/FIFO]
+[matrix_multiplication/FIFO] gem5 version 23.0.0.1
+[matrix_multiplication/FIFO] gem5 compiled Nov 17 2025 19:41:12
+[matrix_multiplication/FIFO] gem5 started Nov 21 2025 07:11:32
+[matrix_multiplication/FIFO] gem5 executing on a9b863cfd94e, pid 635
+[matrix_multiplication/FIFO] command line: /gem5/build/X86/gem5.opt --outdir=m5out/matrix_multiplication/FIFO gem5_config.py --cmd=workload/matrix_multiplication --l2_policy=FIFO
+[matrix_multiplication/FIFO]
+[matrix_multiplication/FIFO] info: Standard input is not a terminal, disabling listeners.
+[matrix_multiplication/FIFO] --- Starting Simulation ---
+[matrix_multiplication/FIFO] Workload: workload/matrix_multiplication
+[matrix_multiplication/FIFO] L2 Policy: FIFO
+[matrix_multiplication/FIFO] ---------------------------
+[matrix_multiplication/FIFO] --- Initialization Done. Starting Multiplication... ---
+[matrix_multiplication/FIFO] Result checksum (C[0][0]): 5559680
+[matrix_multiplication/FIFO] Exiting @ tick 94350399000 because exiting with last active thread context
+[DONE]  matrix_multiplication using FIFO
+[matrix_multiplication/Random] Global frequency set at 1000000000000 ticks per second
+[matrix_multiplication/Random] gem5 Simulator System.  https://www.gem5.org
+[matrix_multiplication/Random] gem5 is copyrighted software; use the --copyright option for details.
+[matrix_multiplication/Random]
+[matrix_multiplication/Random] gem5 version 23.0.0.1
+[matrix_multiplication/Random] gem5 compiled Nov 17 2025 19:41:12
+[matrix_multiplication/Random] gem5 started Nov 21 2025 07:11:32
+[matrix_multiplication/Random] gem5 executing on a9b863cfd94e, pid 629
+[matrix_multiplication/Random] command line: /gem5/build/X86/gem5.opt --outdir=m5out/matrix_multiplication/Random gem5_config.py --cmd=workload/matrix_multiplication --l2_policy=Random
+[matrix_multiplication/Random]
+[matrix_multiplication/Random] info: Standard input is not a terminal, disabling listeners.
+[matrix_multiplication/Random] --- Starting Simulation ---
+[matrix_multiplication/Random] Workload: workload/matrix_multiplication
+[matrix_multiplication/Random] L2 Policy: Random
+[matrix_multiplication/Random] ---------------------------
+[matrix_multiplication/Random] --- Initialization Done. Starting Multiplication... ---
+[matrix_multiplication/Random] Result checksum (C[0][0]): 5559680
+[matrix_multiplication/Random] Exiting @ tick 92739121000 because exiting with last active thread context
+[DONE]  matrix_multiplication using Random
+--- Batch of 4 running... waiting for completion ---
+[START] quicksort using LRU...
+[START] quicksort using FIFO...
+[START] quicksort using RRIP...
+[START] quicksort using Random...
+[quicksort/Random] Global frequency set at 1000000000000 ticks per second
+[quicksort/Random] gem5 Simulator System.  https://www.gem5.org
+[quicksort/Random] gem5 is copyrighted software; use the --copyright option for details.
+[quicksort/Random]
+[quicksort/Random] gem5 version 23.0.0.1
+[quicksort/Random] gem5 compiled Nov 17 2025 19:41:12
+[quicksort/Random] gem5 started Nov 21 2025 07:22:33
+[quicksort/Random] gem5 executing on a9b863cfd94e, pid 710
+[quicksort/Random] command line: /gem5/build/X86/gem5.opt --outdir=m5out/quicksort/Random gem5_config.py --cmd=workload/quicksort --l2_policy=Random
+[quicksort/Random]
+[quicksort/Random] info: Standard input is not a terminal, disabling listeners.
+[quicksort/Random] --- Starting Simulation ---
+[quicksort/Random] Workload: workload/quicksort
+[quicksort/Random] L2 Policy: Random
+[quicksort/Random] ---------------------------
+[quicksort/Random] --- Initialization Done. Starting Sort... ---
+[quicksort/Random] Sort checksum (array[0]): 3889
+[quicksort/Random] Exiting @ tick 88968561000 because exiting with last active thread context
+[DONE]  quicksort using Random
+[quicksort/FIFO] Global frequency set at 1000000000000 ticks per second
+[quicksort/FIFO] gem5 Simulator System.  https://www.gem5.org
+[quicksort/FIFO] gem5 is copyrighted software; use the --copyright option for details.
+[quicksort/FIFO]
+[quicksort/FIFO] gem5 version 23.0.0.1
+[quicksort/FIFO] gem5 compiled Nov 17 2025 19:41:12
+[quicksort/FIFO] gem5 started Nov 21 2025 07:22:34
+[quicksort/FIFO] gem5 executing on a9b863cfd94e, pid 707
+[quicksort/FIFO] command line: /gem5/build/X86/gem5.opt --outdir=m5out/quicksort/FIFO gem5_config.py --cmd=workload/quicksort --l2_policy=FIFO
+[quicksort/FIFO]
+[quicksort/FIFO] info: Standard input is not a terminal, disabling listeners.
+[quicksort/FIFO] --- Starting Simulation ---
+[quicksort/FIFO] Workload: workload/quicksort
+[quicksort/FIFO] L2 Policy: FIFO
+[quicksort/FIFO] ---------------------------
+[quicksort/FIFO] --- Initialization Done. Starting Sort... ---
+[quicksort/FIFO] Sort checksum (array[0]): 3889
+[quicksort/FIFO] Exiting @ tick 88939191000 because exiting with last active thread context
+[DONE]  quicksort using FIFO
+[quicksort/RRIP] Global frequency set at 1000000000000 ticks per second
+[quicksort/RRIP] gem5 Simulator System.  https://www.gem5.org
+[quicksort/RRIP] gem5 is copyrighted software; use the --copyright option for details.
+[quicksort/RRIP]
+[quicksort/RRIP] gem5 version 23.0.0.1
+[quicksort/RRIP] gem5 compiled Nov 17 2025 19:41:12
+[quicksort/RRIP] gem5 started Nov 21 2025 07:22:33
+[quicksort/RRIP] gem5 executing on a9b863cfd94e, pid 704
+[quicksort/RRIP] command line: /gem5/build/X86/gem5.opt --outdir=m5out/quicksort/RRIP gem5_config.py --cmd=workload/quicksort --l2_policy=RRIP
+[quicksort/RRIP]
+[quicksort/RRIP] info: Standard input is not a terminal, disabling listeners.
+[quicksort/RRIP] --- Starting Simulation ---
+[quicksort/RRIP] Workload: workload/quicksort
+[quicksort/RRIP] L2 Policy: RRIP
+[quicksort/RRIP] ---------------------------
+[quicksort/RRIP] --- Initialization Done. Starting Sort... ---
+[quicksort/RRIP] Sort checksum (array[0]): 3889
+[quicksort/RRIP] Exiting @ tick 88949762000 because exiting with last active thread context
+[DONE]  quicksort using RRIP
+[quicksort/LRU] Global frequency set at 1000000000000 ticks per second
+[quicksort/LRU] gem5 Simulator System.  https://www.gem5.org
+[quicksort/LRU] gem5 is copyrighted software; use the --copyright option for details.
+[quicksort/LRU]
+[quicksort/LRU] gem5 version 23.0.0.1
+[quicksort/LRU] gem5 compiled Nov 17 2025 19:41:12
+[quicksort/LRU] gem5 started Nov 21 2025 07:22:33
+[quicksort/LRU] gem5 executing on a9b863cfd94e, pid 701
+[quicksort/LRU] command line: /gem5/build/X86/gem5.opt --outdir=m5out/quicksort/LRU gem5_config.py --cmd=workload/quicksort --l2_policy=LRU
+[quicksort/LRU]
+[quicksort/LRU] info: Standard input is not a terminal, disabling listeners.
+[quicksort/LRU] --- Starting Simulation ---
+[quicksort/LRU] Workload: workload/quicksort
+[quicksort/LRU] L2 Policy: LRU
+[quicksort/LRU] ---------------------------
+[quicksort/LRU] --- Initialization Done. Starting Sort... ---
+[quicksort/LRU] Sort checksum (array[0]): 3889
+[quicksort/LRU] Exiting @ tick 88943973000 because exiting with last active thread context
+[DONE]  quicksort using LRU
+--- Batch of 4 running... waiting for completion ---
+[START] breadth_first_search using FIFO...
+[START] breadth_first_search using LRU...
+[START] breadth_first_search using RRIP...
+[START] breadth_first_search using Random...
+[breadth_first_search/LRU] Global frequency set at 1000000000000 ticks per second
+[breadth_first_search/LRU] gem5 Simulator System.  https://www.gem5.org
+[breadth_first_search/LRU] gem5 is copyrighted software; use the --copyright option for details.
+[breadth_first_search/LRU]
+[breadth_first_search/LRU] gem5 version 23.0.0.1
+[breadth_first_search/LRU] gem5 compiled Nov 17 2025 19:41:12
+[breadth_first_search/LRU] gem5 started Nov 21 2025 07:31:38
+[breadth_first_search/LRU] gem5 executing on a9b863cfd94e, pid 776
+[breadth_first_search/LRU] command line: /gem5/build/X86/gem5.opt --outdir=m5out/breadth_first_search/LRU gem5_config.py --cmd=workload/breadth_first_search --l2_policy=LRU
+[breadth_first_search/LRU]
+[breadth_first_search/LRU] info: Standard input is not a terminal, disabling listeners.
+[breadth_first_search/LRU] --- Starting Simulation ---
+[breadth_first_search/LRU] Workload: workload/breadth_first_search
+[breadth_first_search/LRU] L2 Policy: LRU
+[breadth_first_search/LRU] ---------------------------
+[breadth_first_search/LRU] Starting BFS from vertex 0...
+[breadth_first_search/LRU] BFS traversal checksum: 49995000
+[breadth_first_search/LRU] Starting BFS from vertex 5000...
+[breadth_first_search/LRU] BFS traversal checksum: 49995000
+[breadth_first_search/LRU] Exiting @ tick 47240536000 because exiting with last active thread context
+[DONE]  breadth_first_search using LRU
+[breadth_first_search/RRIP] Global frequency set at 1000000000000 ticks per second
+[breadth_first_search/RRIP] gem5 Simulator System.  https://www.gem5.org
+[breadth_first_search/RRIP] gem5 is copyrighted software; use the --copyright option for details.
+[breadth_first_search/RRIP]
+[breadth_first_search/RRIP] gem5 version 23.0.0.1
+[breadth_first_search/RRIP] gem5 compiled Nov 17 2025 19:41:12
+[breadth_first_search/RRIP] gem5 started Nov 21 2025 07:31:38
+[breadth_first_search/RRIP] gem5 executing on a9b863cfd94e, pid 781
+[breadth_first_search/RRIP] command line: /gem5/build/X86/gem5.opt --outdir=m5out/breadth_first_search/RRIP gem5_config.py --cmd=workload/breadth_first_search --l2_policy=RRIP
+[breadth_first_search/RRIP]
+[breadth_first_search/RRIP] info: Standard input is not a terminal, disabling listeners.
+[breadth_first_search/RRIP] --- Starting Simulation ---
+[breadth_first_search/RRIP] Workload: workload/breadth_first_search
+[breadth_first_search/RRIP] L2 Policy: RRIP
+[breadth_first_search/RRIP] ---------------------------
+[breadth_first_search/RRIP] Starting BFS from vertex 0...
+[breadth_first_search/RRIP] BFS traversal checksum: 49995000
+[breadth_first_search/RRIP] Starting BFS from vertex 5000...
+[breadth_first_search/RRIP] BFS traversal checksum: 49995000
+[breadth_first_search/RRIP] Exiting @ tick 47202223000 because exiting with last active thread context
+[DONE]  breadth_first_search using RRIP
+[breadth_first_search/Random] Global frequency set at 1000000000000 ticks per second
+[breadth_first_search/Random] gem5 Simulator System.  https://www.gem5.org
+[breadth_first_search/Random] gem5 is copyrighted software; use the --copyright option for details.
+[breadth_first_search/Random]
+[breadth_first_search/Random] gem5 version 23.0.0.1
+[breadth_first_search/Random] gem5 compiled Nov 17 2025 19:41:12
+[breadth_first_search/Random] gem5 started Nov 21 2025 07:31:38
+[breadth_first_search/Random] gem5 executing on a9b863cfd94e, pid 779
+[breadth_first_search/Random] command line: /gem5/build/X86/gem5.opt --outdir=m5out/breadth_first_search/Random gem5_config.py --cmd=workload/breadth_first_search --l2_policy=Random
+[breadth_first_search/Random]
+[breadth_first_search/Random] info: Standard input is not a terminal, disabling listeners.
+[breadth_first_search/Random] --- Starting Simulation ---
+[breadth_first_search/Random] Workload: workload/breadth_first_search
+[breadth_first_search/Random] L2 Policy: Random
+[breadth_first_search/Random] ---------------------------
+[breadth_first_search/Random] Starting BFS from vertex 0...
+[breadth_first_search/Random] BFS traversal checksum: 49995000
+[breadth_first_search/Random] Starting BFS from vertex 5000...
+[breadth_first_search/Random] BFS traversal checksum: 49995000
+[breadth_first_search/Random] Exiting @ tick 47973303000 because exiting with last active thread context
+[DONE]  breadth_first_search using Random
+[breadth_first_search/FIFO] Global frequency set at 1000000000000 ticks per second
+[breadth_first_search/FIFO] gem5 Simulator System.  https://www.gem5.org
+[breadth_first_search/FIFO] gem5 is copyrighted software; use the --copyright option for details.
+[breadth_first_search/FIFO]
+[breadth_first_search/FIFO] gem5 version 23.0.0.1
+[breadth_first_search/FIFO] gem5 compiled Nov 17 2025 19:41:12
+[breadth_first_search/FIFO] gem5 started Nov 21 2025 07:31:38
+[breadth_first_search/FIFO] gem5 executing on a9b863cfd94e, pid 773
+[breadth_first_search/FIFO] command line: /gem5/build/X86/gem5.opt --outdir=m5out/breadth_first_search/FIFO gem5_config.py --cmd=workload/breadth_first_search --l2_policy=FIFO
+[breadth_first_search/FIFO]
+[breadth_first_search/FIFO] info: Standard input is not a terminal, disabling listeners.
+[breadth_first_search/FIFO] --- Starting Simulation ---
+[breadth_first_search/FIFO] Workload: workload/breadth_first_search
+[breadth_first_search/FIFO] L2 Policy: FIFO
+[breadth_first_search/FIFO] ---------------------------
+[breadth_first_search/FIFO] Starting BFS from vertex 0...
+[breadth_first_search/FIFO] BFS traversal checksum: 49995000
+[breadth_first_search/FIFO] Starting BFS from vertex 5000...
+[breadth_first_search/FIFO] BFS traversal checksum: 49995000
+[breadth_first_search/FIFO] Exiting @ tick 48041661000 because exiting with last active thread context
+[DONE]  breadth_first_search using FIFO
+--- Batch of 4 running... waiting for completion ---
+[START] streaming using LRU...
+[START] streaming using FIFO...
+[START] streaming using RRIP...
+[START] streaming using Random...
+[streaming/RRIP] Global frequency set at 1000000000000 ticks per second
+[streaming/RRIP] gem5 Simulator System.  https://www.gem5.org
+[streaming/RRIP] gem5 is copyrighted software; use the --copyright option for details.
+[streaming/RRIP]
+[streaming/RRIP] gem5 version 23.0.0.1
+[streaming/RRIP] gem5 compiled Nov 17 2025 19:41:12
+[streaming/RRIP] gem5 started Nov 21 2025 07:34:51
+[streaming/RRIP] gem5 executing on a9b863cfd94e, pid 851
+[streaming/RRIP] command line: /gem5/build/X86/gem5.opt --outdir=m5out/streaming/RRIP gem5_config.py --cmd=workload/streaming --l2_policy=RRIP
+[streaming/RRIP]
+[streaming/RRIP] info: Standard input is not a terminal, disabling listeners.
+[streaming/RRIP] --- Starting Simulation ---
+[streaming/RRIP] Workload: workload/streaming
+[streaming/RRIP] L2 Policy: RRIP
+[streaming/RRIP] ---------------------------
+[streaming/RRIP] --- Initialization Done. Starting Stream... ---
+[streaming/RRIP] Streaming sum: 1999999000000
+[streaming/RRIP] Exiting @ tick 25129759000 because exiting with last active thread context
+[DONE]  streaming using RRIP
+[streaming/Random] Global frequency set at 1000000000000 ticks per second
+[streaming/Random] gem5 Simulator System.  https://www.gem5.org
+[streaming/Random] gem5 is copyrighted software; use the --copyright option for details.
+[streaming/Random]
+[streaming/Random] gem5 version 23.0.0.1
+[streaming/Random] gem5 compiled Nov 17 2025 19:41:12
+[streaming/Random] gem5 started Nov 21 2025 07:34:51
+[streaming/Random] gem5 executing on a9b863cfd94e, pid 854
+[streaming/Random] command line: /gem5/build/X86/gem5.opt --outdir=m5out/streaming/Random gem5_config.py --cmd=workload/streaming --l2_policy=Random
+[streaming/Random]
+[streaming/Random] info: Standard input is not a terminal, disabling listeners.
+[streaming/Random] --- Starting Simulation ---
+[streaming/Random] Workload: workload/streaming
+[streaming/Random] L2 Policy: Random
+[streaming/Random] ---------------------------
+[streaming/Random] --- Initialization Done. Starting Stream... ---
+[streaming/Random] Streaming sum: 1999999000000
+[streaming/Random] Exiting @ tick 24996698000 because exiting with last active thread context
+[DONE]  streaming using Random
+[streaming/FIFO] Global frequency set at 1000000000000 ticks per second
+[streaming/FIFO] gem5 Simulator System.  https://www.gem5.org
+[streaming/FIFO] gem5 is copyrighted software; use the --copyright option for details.
+[streaming/FIFO]
+[streaming/FIFO] gem5 version 23.0.0.1
+[streaming/FIFO] gem5 compiled Nov 17 2025 19:41:12
+[streaming/FIFO] gem5 started Nov 21 2025 07:34:51
+[streaming/FIFO] gem5 executing on a9b863cfd94e, pid 845
+[streaming/FIFO] command line: /gem5/build/X86/gem5.opt --outdir=m5out/streaming/FIFO gem5_config.py --cmd=workload/streaming --l2_policy=FIFO
+[streaming/FIFO]
+[streaming/FIFO] info: Standard input is not a terminal, disabling listeners.
+[streaming/FIFO] --- Starting Simulation ---
+[streaming/FIFO] Workload: workload/streaming
+[streaming/FIFO] L2 Policy: FIFO
+[streaming/FIFO] ---------------------------
+[streaming/FIFO] --- Initialization Done. Starting Stream... ---
+[streaming/FIFO] Streaming sum: 1999999000000
+[streaming/FIFO] Exiting @ tick 25130648000 because exiting with last active thread context
+[DONE]  streaming using FIFO
+[streaming/LRU] Global frequency set at 1000000000000 ticks per second
+[streaming/LRU] gem5 Simulator System.  https://www.gem5.org
+[streaming/LRU] gem5 is copyrighted software; use the --copyright option for details.
+[streaming/LRU]
+[streaming/LRU] gem5 version 23.0.0.1
+[streaming/LRU] gem5 compiled Nov 17 2025 19:41:12
+[streaming/LRU] gem5 started Nov 21 2025 07:34:51
+[streaming/LRU] gem5 executing on a9b863cfd94e, pid 848
+[streaming/LRU] command line: /gem5/build/X86/gem5.opt --outdir=m5out/streaming/LRU gem5_config.py --cmd=workload/streaming --l2_policy=LRU
+[streaming/LRU]
+[streaming/LRU] info: Standard input is not a terminal, disabling listeners.
+[streaming/LRU] --- Starting Simulation ---
+[streaming/LRU] Workload: workload/streaming
+[streaming/LRU] L2 Policy: LRU
+[streaming/LRU] ---------------------------
+[streaming/LRU] --- Initialization Done. Starting Stream... ---
+[streaming/LRU] Streaming sum: 1999999000000
+[streaming/LRU] Exiting @ tick 25131483000 because exiting with last active thread context
+[DONE]  streaming using LRU
+==========================================
+All experiments completed successfully.
+Parallelism used: 4
+Results are stored in the 'm5out' folder.

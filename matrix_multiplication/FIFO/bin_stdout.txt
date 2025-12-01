@@ -1,0 +1,18 @@
+[matrix_multiplication/FIFO] Global frequency set at 1000000000000 ticks per second
+[matrix_multiplication/FIFO] gem5 Simulator System.  https://www.gem5.org
+[matrix_multiplication/FIFO] gem5 is copyrighted software; use the --copyright option for details.
+[matrix_multiplication/FIFO] 
+[matrix_multiplication/FIFO] gem5 version 23.0.0.1
+[matrix_multiplication/FIFO] gem5 compiled Nov 17 2025 19:41:12
+[matrix_multiplication/FIFO] gem5 started Nov 21 2025 07:11:32
+[matrix_multiplication/FIFO] gem5 executing on a9b863cfd94e, pid 635
+[matrix_multiplication/FIFO] command line: /gem5/build/X86/gem5.opt --outdir=m5out/matrix_multiplication/FIFO gem5_config.py --cmd=workload/matrix_multiplication --l2_policy=FIFO
+[matrix_multiplication/FIFO] 
+[matrix_multiplication/FIFO] info: Standard input is not a terminal, disabling listeners.
+[matrix_multiplication/FIFO] --- Starting Simulation ---
+[matrix_multiplication/FIFO] Workload: workload/matrix_multiplication
+[matrix_multiplication/FIFO] L2 Policy: FIFO
+[matrix_multiplication/FIFO] ---------------------------
+[matrix_multiplication/FIFO] --- Initialization Done. Starting Multiplication... ---
+[matrix_multiplication/FIFO] Result checksum (C[0][0]): 5559680
+[matrix_multiplication/FIFO] Exiting @ tick 94350399000 because exiting with last active thread context

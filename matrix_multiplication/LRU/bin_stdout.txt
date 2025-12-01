@@ -1,0 +1,18 @@
+[matrix_multiplication/LRU] Global frequency set at 1000000000000 ticks per second
+[matrix_multiplication/LRU] gem5 Simulator System.  https://www.gem5.org
+[matrix_multiplication/LRU] gem5 is copyrighted software; use the --copyright option for details.
+[matrix_multiplication/LRU] 
+[matrix_multiplication/LRU] gem5 version 23.0.0.1
+[matrix_multiplication/LRU] gem5 compiled Nov 17 2025 19:41:12
+[matrix_multiplication/LRU] gem5 started Nov 21 2025 07:11:32
+[matrix_multiplication/LRU] gem5 executing on a9b863cfd94e, pid 632
+[matrix_multiplication/LRU] command line: /gem5/build/X86/gem5.opt --outdir=m5out/matrix_multiplication/LRU gem5_config.py --cmd=workload/matrix_multiplication --l2_policy=LRU
+[matrix_multiplication/LRU] 
+[matrix_multiplication/LRU] info: Standard input is not a terminal, disabling listeners.
+[matrix_multiplication/LRU] --- Starting Simulation ---
+[matrix_multiplication/LRU] Workload: workload/matrix_multiplication
+[matrix_multiplication/LRU] L2 Policy: LRU
+[matrix_multiplication/LRU] ---------------------------
+[matrix_multiplication/LRU] --- Initialization Done. Starting Multiplication... ---
+[matrix_multiplication/LRU] Result checksum (C[0][0]): 5559680
+[matrix_multiplication/LRU] Exiting @ tick 94275500000 because exiting with last active thread context

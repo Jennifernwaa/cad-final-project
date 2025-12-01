@@ -1,0 +1,18 @@
+[quicksort/RRIP] Global frequency set at 1000000000000 ticks per second
+[quicksort/RRIP] gem5 Simulator System.  https://www.gem5.org
+[quicksort/RRIP] gem5 is copyrighted software; use the --copyright option for details.
+[quicksort/RRIP] 
+[quicksort/RRIP] gem5 version 23.0.0.1
+[quicksort/RRIP] gem5 compiled Nov 17 2025 19:41:12
+[quicksort/RRIP] gem5 started Nov 21 2025 07:22:33
+[quicksort/RRIP] gem5 executing on a9b863cfd94e, pid 704
+[quicksort/RRIP] command line: /gem5/build/X86/gem5.opt --outdir=m5out/quicksort/RRIP gem5_config.py --cmd=workload/quicksort --l2_policy=RRIP
+[quicksort/RRIP] 
+[quicksort/RRIP] info: Standard input is not a terminal, disabling listeners.
+[quicksort/RRIP] --- Starting Simulation ---
+[quicksort/RRIP] Workload: workload/quicksort
+[quicksort/RRIP] L2 Policy: RRIP
+[quicksort/RRIP] ---------------------------
+[quicksort/RRIP] --- Initialization Done. Starting Sort... ---
+[quicksort/RRIP] Sort checksum (array[0]): 3889
+[quicksort/RRIP] Exiting @ tick 88949762000 because exiting with last active thread context

@@ -1,0 +1,18 @@
+[streaming/RRIP] Global frequency set at 1000000000000 ticks per second
+[streaming/RRIP] gem5 Simulator System.  https://www.gem5.org
+[streaming/RRIP] gem5 is copyrighted software; use the --copyright option for details.
+[streaming/RRIP] 
+[streaming/RRIP] gem5 version 23.0.0.1
+[streaming/RRIP] gem5 compiled Nov 17 2025 19:41:12
+[streaming/RRIP] gem5 started Nov 21 2025 07:34:51
+[streaming/RRIP] gem5 executing on a9b863cfd94e, pid 851
+[streaming/RRIP] command line: /gem5/build/X86/gem5.opt --outdir=m5out/streaming/RRIP gem5_config.py --cmd=workload/streaming --l2_policy=RRIP
+[streaming/RRIP] 
+[streaming/RRIP] info: Standard input is not a terminal, disabling listeners.
+[streaming/RRIP] --- Starting Simulation ---
+[streaming/RRIP] Workload: workload/streaming
+[streaming/RRIP] L2 Policy: RRIP
+[streaming/RRIP] ---------------------------
+[streaming/RRIP] --- Initialization Done. Starting Stream... ---
+[streaming/RRIP] Streaming sum: 1999999000000
+[streaming/RRIP] Exiting @ tick 25129759000 because exiting with last active thread context

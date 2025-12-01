@@ -1,0 +1,18 @@
+[matrix_multiplication/RRIP] Global frequency set at 1000000000000 ticks per second
+[matrix_multiplication/RRIP] gem5 Simulator System.  https://www.gem5.org
+[matrix_multiplication/RRIP] gem5 is copyrighted software; use the --copyright option for details.
+[matrix_multiplication/RRIP] 
+[matrix_multiplication/RRIP] gem5 version 23.0.0.1
+[matrix_multiplication/RRIP] gem5 compiled Nov 17 2025 19:41:12
+[matrix_multiplication/RRIP] gem5 started Nov 21 2025 07:11:32
+[matrix_multiplication/RRIP] gem5 executing on a9b863cfd94e, pid 636
+[matrix_multiplication/RRIP] command line: /gem5/build/X86/gem5.opt --outdir=m5out/matrix_multiplication/RRIP gem5_config.py --cmd=workload/matrix_multiplication --l2_policy=RRIP
+[matrix_multiplication/RRIP] 
+[matrix_multiplication/RRIP] info: Standard input is not a terminal, disabling listeners.
+[matrix_multiplication/RRIP] --- Starting Simulation ---
+[matrix_multiplication/RRIP] Workload: workload/matrix_multiplication
+[matrix_multiplication/RRIP] L2 Policy: RRIP
+[matrix_multiplication/RRIP] ---------------------------
+[matrix_multiplication/RRIP] --- Initialization Done. Starting Multiplication... ---
+[matrix_multiplication/RRIP] Result checksum (C[0][0]): 5559680
+[matrix_multiplication/RRIP] Exiting @ tick 88940047000 because exiting with last active thread context

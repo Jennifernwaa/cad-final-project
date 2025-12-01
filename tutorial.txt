@@ -1,0 +1,90 @@
+================================================================================
+GEM5 WORKFLOW CHEAT SHEET
+================================================================================
+
+PHASE 1: ONE-TIME SETUP
+(Run this once to install GEM5)
+--------------------------------------------------------------------------------
+
+[Step 1] Configure Git & Clone Source Code
+(Run in Windows PowerShell)
+  # CRITICAL: Prevents Windows from breaking Linux scripts
+  git config --global core.autocrlf false
+  
+  # Clone the repo
+  git clone https://gem5.googlesource.com/public/gem5
+  cd gem5
+
+[Step 2] Build Simulator
+(Run in Windows PowerShell)
+  # 1. Enter Docker Container
+  docker run --rm -it -v "%cd%:/gem5" ghcr.io/gem5/ubuntu-22.04_all-dependencies:v23-0 bash
+
+  # 2. Inside Docker Container:
+  cd /gem5
+  scons build/X86/gem5.opt -j $(nproc)
+  exit
+
+
+================================================================================
+PHASE 2: DAILY WORKFLOW
+(Run this every time you want to simulate)
+================================================================================
+
+[Step 1] Enter Environment
+(Run in Windows PowerShell inside 'gem5' folder)
+  docker run --rm -it -v "%cd%:/gem5" ghcr.io/gem5/ubuntu-22.04_all-dependencies:v23-0 bash
+
+[Step 2] Compile Workloads
+(Run inside Docker)
+  # Navigate to your project folder
+  cd /gem5/project/policy_comparison
+
+  # Compile C files to Static Binaries
+  gcc -O2 -static workload/matrix_multiplication.c -o workload/matrix_multiplication
+  gcc -O2 -static workload/quicksort.c -o workload/quicksort
+  gcc -O2 -static workload/breadth_first_search.c -o workload/breadth_first_search
+  gcc -O2 -static workload/streaming.c -o workload/streaming
+
+[Step 3] Run Simulation Batch
+(Run inside Docker)
+  # Make script executable (Only needs to be done once)
+  chmod +x run_comparison.sh
+
+  # Run the parallel script
+  ./run_comparison.sh
+
+[Step 4] Extract Data
+(Run inside Docker after simulation finishes)
+  python3 parse_results.py
+
+[Step 5] To exit
+  exit
+
+DOCKER COMMAND BREAKDOWN
+------------------------
+Command: docker run --rm -it -v "%cd%:/gem5" [IMAGE_URL] bash
+
+1. docker run
+   Creates and starts a new container instance from an image.
+
+2. --rm
+   "Remove". Automatically deletes the container when you exit.
+   Prevents stopped containers from filling up disk space.
+
+3. -it
+   "Interactive TTY". Connects your keyboard and terminal to the container.
+   Allows you to type commands inside the Linux environment.
+
+4. -v "%cd%:/gem5"
+   "Volume". Creates a bridge between your computer and Docker.
+   * Left Side (%cd%): Current Directory on Windows (Use ${PWD} in PowerShell).
+   * Right Side (:/gem5): The folder inside Linux.
+   * Effect: Files saved in one location appear in the other instantly.
+
+5. ghcr.io/gem5/...
+   "Image". The specific version of Linux with GEM5 pre-installed to download.
+
+6. bash
+   "Shell". The program to run on startup. Opens the command prompt so you 
+   can execute multiple commands.

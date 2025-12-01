@@ -1,0 +1,18 @@
+[quicksort/LRU] Global frequency set at 1000000000000 ticks per second
+[quicksort/LRU] gem5 Simulator System.  https://www.gem5.org
+[quicksort/LRU] gem5 is copyrighted software; use the --copyright option for details.
+[quicksort/LRU] 
+[quicksort/LRU] gem5 version 23.0.0.1
+[quicksort/LRU] gem5 compiled Nov 17 2025 19:41:12
+[quicksort/LRU] gem5 started Nov 21 2025 07:22:33
+[quicksort/LRU] gem5 executing on a9b863cfd94e, pid 701
+[quicksort/LRU] command line: /gem5/build/X86/gem5.opt --outdir=m5out/quicksort/LRU gem5_config.py --cmd=workload/quicksort --l2_policy=LRU
+[quicksort/LRU] 
+[quicksort/LRU] info: Standard input is not a terminal, disabling listeners.
+[quicksort/LRU] --- Starting Simulation ---
+[quicksort/LRU] Workload: workload/quicksort
+[quicksort/LRU] L2 Policy: LRU
+[quicksort/LRU] ---------------------------
+[quicksort/LRU] --- Initialization Done. Starting Sort... ---
+[quicksort/LRU] Sort checksum (array[0]): 3889
+[quicksort/LRU] Exiting @ tick 88943973000 because exiting with last active thread context

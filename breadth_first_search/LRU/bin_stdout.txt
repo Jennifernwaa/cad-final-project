@@ -1,0 +1,20 @@
+[breadth_first_search/LRU] Global frequency set at 1000000000000 ticks per second
+[breadth_first_search/LRU] gem5 Simulator System.  https://www.gem5.org
+[breadth_first_search/LRU] gem5 is copyrighted software; use the --copyright option for details.
+[breadth_first_search/LRU] 
+[breadth_first_search/LRU] gem5 version 23.0.0.1
+[breadth_first_search/LRU] gem5 compiled Nov 17 2025 19:41:12
+[breadth_first_search/LRU] gem5 started Nov 21 2025 07:31:38
+[breadth_first_search/LRU] gem5 executing on a9b863cfd94e, pid 776
+[breadth_first_search/LRU] command line: /gem5/build/X86/gem5.opt --outdir=m5out/breadth_first_search/LRU gem5_config.py --cmd=workload/breadth_first_search --l2_policy=LRU
+[breadth_first_search/LRU] 
+[breadth_first_search/LRU] info: Standard input is not a terminal, disabling listeners.
+[breadth_first_search/LRU] --- Starting Simulation ---
+[breadth_first_search/LRU] Workload: workload/breadth_first_search
+[breadth_first_search/LRU] L2 Policy: LRU
+[breadth_first_search/LRU] ---------------------------
+[breadth_first_search/LRU] Starting BFS from vertex 0...
+[breadth_first_search/LRU] BFS traversal checksum: 49995000
+[breadth_first_search/LRU] Starting BFS from vertex 5000...
+[breadth_first_search/LRU] BFS traversal checksum: 49995000
+[breadth_first_search/LRU] Exiting @ tick 47240536000 because exiting with last active thread context

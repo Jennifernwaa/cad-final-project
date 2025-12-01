@@ -1,0 +1,37 @@
+
+System Configuration (Fixed Parameters established during the experimental setup)
+--------------------
+Simulator: GEM5 (SE Mode)
+CPU:       DerivO3CPU (Out-of-Order)
+Clock:     1 GHz
+Memory:    512 MB (DDR3)
+Compiler:  GCC (Flags: -O2 -static)
+
+Cache Hierarchy
+---------------
+L1 Cache:  32 KB (Inst) / 32 KB (Data) | 8-way
+L2 Cache:  256 KB (Unified)            | 16-way
+Line Size: 64 Bytes
+Policies:  LRU, FIFO, Random, RRIP
+
+Workload Parameters
+-------------------
+Matrix Mult: Matrix Dimension 256x256  (Size: ~0.75 MB | 3x Cache)
+   Why: Creates a working set 3x larger than the cache capacity. This forces the 
+   cache to constantly decide which rows to evict, testing if the policy can 
+   detect looping patterns (high reuse).
+
+Streaming:   Array Length 2,000,000    (Size: ~8.00 MB | 32x Cache)
+   Why: Uses a massive dataset (32x capacity) to completely overwhelm the 
+   hardware prefetcher. This acts as a control group to prove that data with 
+   zero reuse causes 100% miss rates regardless of policy.
+
+Quicksort:   Array Length 250,000      (Size: ~1.00 MB | 4x Cache)
+   Why: Provides enough data (4x capacity) to overflow the cache while 
+   specifically testing how policies handle a complex mix of sequential 
+   scanning (partitioning) and random recursive jumps.
+
+BFS Graph:   Graph Size 10,000 Nodes   (Size: ~1.00 MB | 4x Cache)
+   Why: Creates scattered memory access via pointer chasing. A 4x overflow is 
+   sufficient here because the CPU cannot predict memory jumps, making every 
+   access a stress test for the replacement policy.

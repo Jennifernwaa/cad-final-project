@@ -1,0 +1,18 @@
+[streaming/LRU] Global frequency set at 1000000000000 ticks per second
+[streaming/LRU] gem5 Simulator System.  https://www.gem5.org
+[streaming/LRU] gem5 is copyrighted software; use the --copyright option for details.
+[streaming/LRU] 
+[streaming/LRU] gem5 version 23.0.0.1
+[streaming/LRU] gem5 compiled Nov 17 2025 19:41:12
+[streaming/LRU] gem5 started Nov 21 2025 07:34:51
+[streaming/LRU] gem5 executing on a9b863cfd94e, pid 848
+[streaming/LRU] command line: /gem5/build/X86/gem5.opt --outdir=m5out/streaming/LRU gem5_config.py --cmd=workload/streaming --l2_policy=LRU
+[streaming/LRU] 
+[streaming/LRU] info: Standard input is not a terminal, disabling listeners.
+[streaming/LRU] --- Starting Simulation ---
+[streaming/LRU] Workload: workload/streaming
+[streaming/LRU] L2 Policy: LRU
+[streaming/LRU] ---------------------------
+[streaming/LRU] --- Initialization Done. Starting Stream... ---
+[streaming/LRU] Streaming sum: 1999999000000
+[streaming/LRU] Exiting @ tick 25131483000 because exiting with last active thread context
